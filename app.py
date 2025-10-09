@@ -1,21 +1,19 @@
 import streamlit as st
-import pickle
+import pandas as pd
 import numpy as np
+import pickle
+import matplotlib.pyplot as plt
 
 # Load the trained model
-with open('model.pkl', 'rb') as file:
-    model = pickle.load(file)
+with open('model.pkl', 'rb') as f:
+    model = pickle.load(f)
 
-# App title
-st.title("Salary Prediction App")
+st.title("Salary Prediction Based on Years of Experience")
 
-# Input: Years of Experience
-years_exp = st.number_input("Enter Years of Experience:", min_value=0.0, step=0.1)
+# Input for years of experience
+years_experience = st.number_input("Enter Years of Experience", min_value=0.0, max_value=30.0, step=0.1)
 
-# Prediction button
 if st.button("Predict Salary"):
-    # Make prediction
-    input_data = np.array([[years_exp]])
-    predicted_salary = model.predict(input_data)[0]
-    
-    st.success(f"Predicted Salary: ₹{predicted_salary:,.2f}")
+    # Prepare input for prediction
+    input_data = pd.DataFrame({'YearsExperience': [years_experience]})
+    predicted_salary = model.predict(input_data)
