@@ -1,6 +1,7 @@
-streamlit==1.38.0
-numpy==2.1.3]
-pandas==2.2.2
-matplotlib==3.8.4
-seaborn==0.13.2
+streamlit
+pickle
+numpy
+pandas
+matplotlib
+seaborn
 sklearn
