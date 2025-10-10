@@ -1,0 +1,7 @@
+streamlit>=1.25
+sklearn
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn>=1.2
