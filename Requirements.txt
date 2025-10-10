@@ -1,7 +1,7 @@
-streamlit
+streamlit>=1.2
 pickle
 numpy
 pandas
 matplotlib
 seaborn
-sklearn
+scikit-learn>=1.25
