@@ -11,7 +11,7 @@ st.info("Enter fractional years (e.g., 2.5, 7.8) to get precise predictions.")
 
 # Load model
 try:
-    with open("model.pkl", "rb") as file:
+    with open("Salary-Dataset-linear-regression/model.pkl", "rb") as file:
         model = pickle.load(file)
 except Exception as e:
     st.error(f"⚠️ Error loading model: {e}")
